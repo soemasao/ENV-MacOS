@@ -23,7 +23,7 @@ print_status() {
 clear
 
 echo -e "${CYAN}====================================================================${NC}"
-echo -e "${CYAN}        AUDIT ALUR & ENVIRONMENT DEVELOPMENT PYTHON (MAC)          ${NC}"
+echo -e "${CYAN}                DEV ENVIRONMENT DIAGNOSTIC ( MAC )                  ${NC}"
 echo -e "${CYAN}====================================================================${NC}"
 
 # ------------------------------------------------------------------------------
@@ -80,5 +80,5 @@ print('${GREEN}✅ SSL, SQLite, Zlib, Ctypes, Readline OK${NC}')
 " 2>/dev/null || echo -e "${RED}❌ Salah satu modul krusial gagal di-load${NC}"
 
 echo -e "\n${CYAN}====================================================================${NC}"
-echo -e "${GREEN}                  PEMERIKSAAN SELESAI & AMAN!                       ${NC}"
+echo -e "${GREEN}                       DIAGNOSTIC COMPLETE                          ${NC}"
 echo -e "${CYAN}====================================================================${NC}\n"
